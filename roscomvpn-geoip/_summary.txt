@@ -1,0 +1,12 @@
+=== SUMMARY: roscomvpn-geoip ===
+Total categories: 3
+Total elements: 43440
+
+Total elements by data type:
+  IPv4: 43334
+  IPv6: 106
+
+Categories Breakdown:
+- DIRECT: 36703 items (IPv4: 36609, IPv6: 94)
+- PRIVATE: 27 items (IPv4: 15, IPv6: 12)
+- WHITELIST: 6710 items (IPv4: 6710)
